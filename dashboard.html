@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IOCL Asset Control Center - Dashboard</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="dashboard-body-layout">
+
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <h2>📦 IOCL Asset</h2>
+        <p>Control Center</p>
+      </div>
+      
+      <ul class="sidebar-links">
+        <li><a href="dashboard.html" class="active"><i class="fa-solid fa-chart-pie"></i> Dashboard</a></li>
+        <li><a href="assets.html"><i class="fa-solid fa-laptop"></i> Manage Assets</a></li>
+        <li><a href="maintenance.html"><i class="fa-solid fa-screwdriver-wrench"></i> Maintenance</a></li>
+        <li><a href="locations.html"><i class="fa-solid fa-building"></i> Locations</a></li>
+        <li><a href="vendors.html"><i class="fa-solid fa-truck-field"></i> Vendors</a></li>
+        <li><a href="reports.html"><i class="fa-solid fa-file-shield"></i> Reports</a></li>
+      </ul>
+
+      <div class="sidebar-footer">
+        <a href="login.html" class="logout-btn"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="main-content-area">
+      
+      <header class="main-header">
+        <div class="header-title">
+          <h1>System Overview</h1>
+          <p>Live Asset Records Network</p>
+        </div>
+        <span class="status-badge-live">Live System</span>
+      </header>
+
+      <section class="kpi-grid">
+        <div class="kpi-card border-blue">
+          <p>Total Active Assets</p>
+          <h3 id="totalAssets">5</h3>
+        </div>
+        <div class="kpi-card border-green">
+          <p>Total Investment</p>
+          <h3 id="totalInvestment">$2,20,000</h3>
+        </div>
+        <div class="kpi-card border-yellow">
+          <p>Open Maintenance Tickets</p>
+          <h3 id="openTickets">2</h3>
+        </div>
+        <div class="kpi-card border-red">
+          <p>Expiring Warranties (30 Days)</p>
+          <h3 id="expiringWarranties">0</h3>
+        </div>
+      </section>
+
+      <section class="table-section">
+        <div class="table-section-header">
+          <h2>Hardware Asset Tracking (Live Records)</h2>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Asset Tag</th>
+              <th>Category</th>
+              <th>Model Number</th>
+              <th>Physical Location</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="assignmentTableBody">
+            <tr>
+              <td class="asset-tag">AST001</td>
+              <td>Laptop</td>
+              <td class="text-muted">Lightning 5420</td>
+              <td>-</td>
+              <td><span class="badge badge-available">Available</span></td>
+            </tr>
+            <tr>
+              <td class="asset-tag">AST002</td>
+              <td>Desktop</td>
+              <td class="text-muted">ProDesk 600</td>
+              <td>-</td>
+              <td><span class="badge badge-assigned">Assigned</span></td>
+            </tr>
+            <tr>
+              <td class="asset-tag">AST003</td>
+              <td>Printer</td>
+              <td class="text-muted">LBP2900</td>
+              <td>-</td>
+              <td><span class="badge badge-available">Available</span></td>
+            </tr>
+            <tr>
+              <td class="asset-tag">AST004</td>
+              <td>Monitor</td>
+              <td class="text-muted">S24R350</td>
+              <td>-</td>
+              <td><span class="badge badge-available">Available</span></td>
+            </tr>
+            <tr>
+              <td class="asset-tag">AST005</td>
+              <td>Laptop</td>
+              <td class="text-muted">E14</td>     
+              <td>-</td>
+              <td><span class="badge badge-repair">In Repair</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+    </main>
+  </div>
+
+</body>
+</html>

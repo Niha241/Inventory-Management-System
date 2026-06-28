@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Assets Management</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h2>Inventory</h2>
+        <ul>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="assets.html">Assets</a></li>
+            <li><a href="maintenance.html">Maintenance</a></li>
+            <li><a href="locations.html">Locations</a></li>
+            <li><a href="vendors.html">Vendors</a></li>
+            <li><a href="reports.html">Reports</a></li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+
+        <h1>Assets</h1>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search Asset Tag"
+                onkeyup="searchAssets()">
+        </div>
+
+        <button class="btn" onclick="addAsset()">
+            Add Asset
+        </button>
+
+        <div class="table-section">
+
+            <table id="assetsTable">
+
+                <thead>
+                    <tr>
+                        <th>Asset Tag</th>
+                        <th>Category</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>AST001</td>
+                        <td>Laptop</td>
+                        <td class="status-available">
+                            Available
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>AST002</td>
+                        <td>Printer</td>
+                        <td class="status-assigned">
+                            Assigned
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>AST003</td>
+                        <td>Desktop</td>
+                        <td class="status-maintenance">
+                            Maintenance
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>

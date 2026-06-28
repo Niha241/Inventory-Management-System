@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maintenance</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+<aside class="sidebar">
+<h2>Inventory</h2>
+
+<ul>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="assets.html">Assets</a></li>
+<li><a href="maintenance.html">Maintenance</a></li>
+<li><a href="locations.html">Locations</a></li>
+<li><a href="vendors.html">Vendors</a></li>
+<li><a href="reports.html">Reports</a></li>
+</ul>
+
+</aside>
+
+<main class="main-content">
+
+<h1>Maintenance Records</h1>
+
+<button
+class="btn"
+onclick="scheduleMaintenance('AST001')">
+Schedule Maintenance
+</button>
+
+<div class="table-section">
+
+<table>
+
+<thead>
+<tr>
+<th>Asset Tag</th>
+<th>Date</th>
+<th>Status</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>AST001</td>
+<td>10-Jun-2026</td>
+<td>Pending</td>
+</tr>
+
+<tr>
+<td>AST005</td>
+<td>12-Jun-2026</td>
+<td>Completed</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</main>
+
+</div>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
